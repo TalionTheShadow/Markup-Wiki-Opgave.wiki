@@ -14,9 +14,10 @@ _Database_
 _SQL_
 
 ## Objekt-orienteret programmering
+_Målepinde_
 
 ## Computerteknologi
-
+_Målepinde_
 ## Clientside programmering
 
 ## Netværks programmering
