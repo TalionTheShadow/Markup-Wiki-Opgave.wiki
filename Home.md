@@ -8,6 +8,10 @@ _C#_
 
 
 ## Database programmering
+_Målepinde_  
+_DB Server_  
+_Database_  
+_SQL_
 
 ## Objekt-orienteret programmering
 
