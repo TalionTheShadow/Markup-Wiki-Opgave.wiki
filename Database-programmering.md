@@ -1,7 +1,5 @@
 #### _Målpinde_
-
-Overordnet målpinde for faget:                                                                                                                                                                                                                   
-  1.Eleven kan udarbejde et avanceret databasedesign, og anvende SQL syntaxen og ORM (Object RelationalMapping) til at opbygge databaser, suppleret af en tilhørende dokumentation.                                                                                                                                                                                       
+                                                                                                                                                                                     
   Målpinde for H1:                                                                                                                                                                                                                                                 
 2.Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner.    
 3.Eleven kan anvende INSERT, UPDATE, DELETE til at foretage manipulationer af en tabel.                                                                                                        
@@ -13,5 +11,8 @@ Overordnet målpinde for faget:
  9.Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 
 #### DB Server
+
+
 #### Database
 #### SQL
+SQL (Structured query language) er et programmerings-sprog som bruges til at gemme og processere information i en database som gemmer information i tabel-form, med rows and columns. Man kan bruge SQL til at gemme, opdatere, fjerne eller søge informationen i databasen.
