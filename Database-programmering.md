@@ -10,4 +10,4 @@ Overordnet målpinde for faget:
  6.Eleven kan implementere konsistenskrav, referenceintegritet, relationer og forskellige constraints.                                                                            
  7.Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller.           
  8.Eleven kan oprette og slette en database.
- 9.Eleven kan oprette Views og begrunde sikkerhedsaspektet.
+  9.Eleven kan oprette Views og begrunde sikkerhedsaspektet.
