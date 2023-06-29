@@ -1,23 +1,27 @@
 ## Studieteknik
-_Målepinde_  
+_Målpinde_  
 _Hvad er Markdown?_
 
 ## Grundlæggende programmering
-_Målepinde_  
+_Målpinde_  
 _C#_
 
 
 ## Database programmering
-_Målepinde_  
+_Målpinde_  
 _DB Server_  
 _Database_  
 _SQL_
 
 ## Objekt-orienteret programmering
-_Målepinde_
+_Målpinde_
 
 ## Computerteknologi
-_Målepinde_
+_Målpinde_
 ## Clientside programmering
+_Målpinde_
+_HTML_
+_CSS_
 
 ## Netværks programmering
+_Målpinde_
