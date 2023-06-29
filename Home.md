@@ -19,9 +19,9 @@ _Målpinde_
 ## Computerteknologi
 _Målpinde_
 ## Clientside programmering
-_Målpinde_
-_HTML_
-_CSS_
+_Målpinde_  
+_HTML_  
+_CSS_  
 
 ## Netværks programmering
-_Målpinde_
+_Målpinde_  
