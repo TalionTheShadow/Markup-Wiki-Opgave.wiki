@@ -1,6 +1,6 @@
 #### _Målpinde_
 
-Overordnet målepind for faget:                                                                                                                                                                                                                   
+Overordnet målpinde for faget:                                                                                                                                                                                                                   
   1.Eleven kan udarbejde et avanceret databasedesign, og anvende SQL syntaxen og ORM (Object RelationalMapping) til at opbygge databaser, suppleret af en tilhørende dokumentation.                                                                                                                                                                                       
   Målpinde for H1:                                                                                                                                                                                                                                                 
 2.Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner.    
