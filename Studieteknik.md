@@ -8,5 +8,7 @@
 
 #### _10 gode råd_
 
+## Step 1: Don't 
+
 #### _Hvad er Markdown?_
 
