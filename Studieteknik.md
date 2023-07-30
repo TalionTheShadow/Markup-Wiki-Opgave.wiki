@@ -10,6 +10,8 @@
 
 ###### _Step 1: Pay Better Attention in Class_
 
+
+
 ###### _Step 2: Take More Effective Notes_
 
 ###### _Step 3: Get More Out Of Your Textbooks_
