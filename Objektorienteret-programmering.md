@@ -4,3 +4,9 @@
 3. Udvide kendskabet til og bruge database normalisering, SQL, relationer, tabeller etc.  
 4. at kunne lave færdig statisk klasse med databasekommunikation der kan bruges på de følgende moduler.   
 5. At kunne arbejde med integration mellem database SQL og C#  
+
+#### Hvad er objektorienteret programmering?
+
+Objektorienteret programmering eller OOP er en form for kodning som bruges til at organisere kode til objekter. Objekter er en instans af en class, og en class er et blueprint som definerer strukturen af objekterne, alle objekter har data kaldet attributes og methods som kun fungerer med dette data.
+
+Hvis vi for eksempel har en bil, så er selve bilen en class, mens at fx Dodge Challenger ville være objektet. Så har vi methods som fx Drive() og Brake() hvilke er vigtige funktioner som biler skal have.
