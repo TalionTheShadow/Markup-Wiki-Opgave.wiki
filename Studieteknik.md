@@ -8,25 +8,25 @@
 
 #### _10 gode råd_
 
-###### _Step 1: _Pay Better Attention in Class_
+###### _Step 1: Pay Better Attention in Class_
 
-###### _Step 2: _Take More Effective Notes_
+###### _Step 2: Take More Effective Notes_
 
-###### Step 3: _Get More Out Of Your Textbooks_
+###### _Step 3: Get More Out Of Your Textbooks_
 
-###### Step 4: _Plan Like A General_
+###### _Step 4: Plan Like A General_
 
-###### Step 5: _Build Your Optimal Study Environment_
+###### _Step 5: Build Your Optimal Study Environment_
 
-###### Step 6: _Fight Entropy And Stay Organized_
+###### _Step 6: Fight Entropy And Stay Organized_
 
-###### Step 7: _Defeat Procrastination_
+###### _Step 7: Defeat Procrastination_
 
-###### Step 8: _Study Smarter_
+###### _Step 8: Study Smarter_
 
-###### Step 9: _Write Better Papers_
+###### _Step 9: Write Better Papers_
 
-###### Step 10: _Make Group Projects Suck Less_
+###### _Step 10: Make Group Projects Suck Less_
 
 #### _Hvad er Markdown?_
 
