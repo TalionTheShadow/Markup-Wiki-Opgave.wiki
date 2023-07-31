@@ -10,10 +10,9 @@
  7. Eleven kan oprette og slette en database.  
  8. Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 
-#### DB Server
+#### Opgaver
 
-
-#### Database
+I dette fag havde vi om databaser og hvordan man kunne bruge dem til at bevare data. Den første opgave vi havde var at lave en database med navnene på eleverne i klassen, og de lærerer vi skulle have. Denne opgave arbejde vi så videre med ved at tilføje lærer og elev ID senere, som vi så puttede i en tabel.
 
 #### SQL
 
