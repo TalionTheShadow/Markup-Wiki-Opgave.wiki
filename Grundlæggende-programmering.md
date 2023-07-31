@@ -12,6 +12,3 @@ dem. (overordnet mål som punkt 1- 12 dækker.)
 10. Eleven kan benytte et debugging-værktøj.   
 11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.   
 12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.  
-#### C#
-
-C# er et programmerings sprog
