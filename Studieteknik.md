@@ -9,5 +9,5 @@
 #### _10 gode råd_
 I denne del af faget blev der arbejdet på 10 råd som bestod af måder som man kunne fokusere og arbejde bedre i sit studie, fx at sidde foran i klassen og finde en metode til at tage notater som passer sig bedst. Vi havde en fremlæggelse om disse råd, og forklarede dem til hinanden under fremlæggelsen.
 
-#### _Hvad er Markdown?_
+
 
