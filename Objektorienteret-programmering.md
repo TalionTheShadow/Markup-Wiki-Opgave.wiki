@@ -10,3 +10,10 @@
 Objektorienteret programmering eller OOP er en form for kodning som bruges til at organisere kode til objekter. Objekter er en instans af en class, og en class er et blueprint som definerer strukturen af objekterne, alle objekter har data kaldet attributes og methods som kun fungerer med dette data.
 
 Hvis vi for eksempel har en bil, så er selve bilen en class, mens at fx Dodge Challenger ville være objektet. Så har vi methods som fx Drive() og Brake() hvilke er vigtige funktioner som biler skal have.
+
+#### Hvad er en constructor?
+![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/2b1dccb0-7aa5-46f3-9fef-f1f96362c4ee)
+
+#### Hvad er en metode?
+
+#### Hvad er en class? 
