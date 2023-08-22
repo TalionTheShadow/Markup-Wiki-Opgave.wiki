@@ -17,15 +17,15 @@ dem. (overordnet mål som punkt 1- 12 dækker.)
 
 Et variabel er en datatype som indeholder numre eller bogstaver. Der er også konstanter, men de kan ikke varierer. Nedenunder vil der står en liste af variabelt datatyper.
 
-#### Datatyper
-*Char:* Char holder enkelte bogstaver omringet af gåseøjne   
-*String:* String er en type der bruges til tekst, fx kan string bruges sådan string greeting = "Hello";  
-*Double:* Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler.  
-*Float:* Float er 4-byte og kan gemme 6-7 decimal digits.  
+#### Datatyper  
 *Long:* Jeg har ikke lært om long, men den er 8-byte. Jeg ved ikke mere om den.
 
 | Datatype | Size | Description |  
 | ----------- | ----------- | ----------- | 
-| Int | 4 bytes | Int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)   |
-| Bool | 1 bytes | Bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no" |
-| Char | 2 bytes | Char holde enkelte bogstaver omringet af gåseøjne | 
+| int | 4 bytes | int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)   |
+| bool | 1 bytes | bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no" |
+| char | 2 bytes | char holde enkelte bogstaver omringet af gåseøjne | 
+| string | 2 bytes per character | String er en type der bruges til tekst, fx kan string bruges sådan string greeting = "Hello"; | 
+| double | 8 bytes | Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler.   | 
+| float | 4 bytes | Float er 4-byte og kan gemme 6-7 decimal digits.| 
+| long | 8 |  | 
