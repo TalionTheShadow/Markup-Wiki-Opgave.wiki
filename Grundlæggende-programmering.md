@@ -18,7 +18,7 @@ dem. (overordnet mål som punkt 1- 12 dækker.)
 Et variabel er en datatype som indeholder numre eller bogstaver. Der er også konstanter, men de kan ikke varierer.
 
 #### Datatyper
-*Int:* Int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)
-*Bool:* Bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no"
-*Char:* Char holder enkelte bogstaver omringet af gåseøjne 
+*Int:* Int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)  
+*Bool:* Bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no"  
+*Char:* Char holder enkelte bogstaver omringet af gåseøjne   
 *String:* 
