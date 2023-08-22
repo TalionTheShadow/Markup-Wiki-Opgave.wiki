@@ -24,8 +24,8 @@ Et variabel er en datatype som indeholder numre eller bogstaver. Der er også ko
 | ----------- | ----------- | ----------- | 
 | int | 4 bytes | int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)   |
 | bool | 1 bytes | bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no" |
-| char | 2 bytes | char holde enkelte bogstaver omringet af gåseøjne | 
+| char | 2 bytes | char holde enkelte bogstaver omringet af gåseøjne, og en char-værdi kan repræsentere bogstaver, tal, symboler eller endda specialtegn. | 
 | string | 2 bytes per character | string er en datatype der bruges til tegn som som bogstaver og symboler, som skal omringes af gåseøjne for at kunne virke. |
 | double | 8 bytes | Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler. | 
-| float | 4 bytes | Float er 4-byte og kan gemme 6-7 decimal digits.| 
+| float | 4 bytes | | 
 | long | 8 bytes | long er en datatype til store heltal med større rækkevidde end andre heltalstyper som "int", nyttig til lagring af store heltalsværdier. | 
