@@ -21,7 +21,7 @@ Et variabel er en datatype som indeholder numre eller bogstaver. Der er også ko
 *Int:* Int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)  
 *Bool:* Bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no"  
 *Char:* Char holder enkelte bogstaver omringet af gåseøjne   
-*String:* String er en type der bruges til tekst, fx kan string bruges sådan string greeting = "Hello";
-*Double:* Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler.
+*String:* String er en type der bruges til tekst, fx kan string bruges sådan string greeting = "Hello";  
+*Double:* Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler.  
 *Float:* Float er 4-byte og kan gemme 6-7 decimal digits.  
 *Long:* Jeg har ikke lært om long, men den er 8-byte. Jeg ved ikke mere om den.
