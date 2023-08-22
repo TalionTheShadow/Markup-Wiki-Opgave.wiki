@@ -15,5 +15,8 @@ Hvis vi for eksempel har en bil, så er selve bilen en class, mens at fx Dodge C
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/2b1dccb0-7aa5-46f3-9fef-f1f96362c4ee)
 
 #### Hvad er en metode?
+![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/79a74293-b101-4e64-ad2a-b9ce07b8d0ce)
+
 
 #### Hvad er en class? 
+![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/8e3c281c-bb0a-43b6-ad9c-2c4dacac4988)
