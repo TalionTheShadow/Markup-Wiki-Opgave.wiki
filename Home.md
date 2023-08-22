@@ -5,7 +5,7 @@ _10 gode råd_
 
 ## Grundlæggende programmering
 _Målpinde_  
-_Variabler_
+_Variabler_  
 _Datatyper_
 
 
