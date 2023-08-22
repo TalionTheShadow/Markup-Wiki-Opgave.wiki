@@ -28,4 +28,4 @@ Et variabel er en datatype som indeholder numre eller bogstaver. Der er også ko
 | string | 2 bytes per character | string er en datatype der bruges til tegn som som bogstaver og symboler, som skal omringes af gåseøjne for at kunne virke. |
 | double | 8 bytes | Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler.   | 
 | float | 4 bytes | Float er 4-byte og kan gemme 6-7 decimal digits.| 
-| long | 8 |  | 
+| long | 8 | long er en datatype til store heltal med større rækkevidde end andre heltalstyper som "int", nyttig til lagring af store heltalsværdier. | 
