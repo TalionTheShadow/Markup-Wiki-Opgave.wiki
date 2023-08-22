@@ -22,3 +22,6 @@ Et variabel er en datatype som indeholder numre eller bogstaver. Der er også ko
 *Bool:* Bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no"  
 *Char:* Char holder enkelte bogstaver omringet af gåseøjne   
 *String:* String er en type der bruges til tekst, fx kan string bruges sådan string greeting = "Hello";
+*Double:* Double er 8-byte og kan gemme 15 decimal digits. Bruges generalt kun til decimaler.
+*Float:* Float er 4-byte og kan gemme 6-7 decimal digits.
+*Long:* Jeg har ikke lært om long, men den er 8-byte. Jeg ved ikke mere om den.
