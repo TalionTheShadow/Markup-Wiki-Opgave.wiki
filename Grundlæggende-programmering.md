@@ -28,3 +28,4 @@ Et variabel er en datatype som indeholder numre eller bogstaver. Der er også ko
 | ----------- | ----------- | ----------- | 
 | Int | 4 byte | Int er en 4-byte datatype som er variabel og kan bruges til hele numre. Den kan holde fra -2,147,483,648 (minus 2 billioner, 1-hundrede og 47 millioner osv) til 2,417,483,647 (2 billioner, 1-hundrede og 47 millioner)   |
 | Bool | 1 byte | Bool er en type som representerer Boolean values, fx "true" og "false" eller "yes" og "no" |
+| ----------- | ----------- | ----------- | 
