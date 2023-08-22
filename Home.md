@@ -5,7 +5,8 @@ _10 gode råd_
 
 ## Grundlæggende programmering
 _Målpinde_  
-_C#_
+_Variabler_
+_Datatyper_
 
 
 ## Database programmering
