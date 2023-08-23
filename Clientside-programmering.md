@@ -2,7 +2,7 @@
 
 1. Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen. Lærlingen kan forklare Client-Server modellen, herunder HTTP-protokollen.
 2. Lærlingen kan anvende grundlæggende HTML struktur og semantik.
-3. Lærlingen kan anvende lister, links, billeder samt tabeller. Lærlingen kan anvende lister, links, billeder samt tabeller.  
+3. Lærlingen kan anvende lister, links, billeder samt tabeller.  
 4. Lærlingen kan anvende HTML formularer.  
 5. Lærlingen kan anvende CSS selectors.  
 6. Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m. Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m.  
