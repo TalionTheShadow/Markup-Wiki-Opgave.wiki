@@ -1,3 +1,4 @@
+#### Målpinde
 1. Eleven kan selvstændigt eller i samarbejde med andre elever løse en arbejdsopgave omhandlende en routet netværksløsning.
 2. Eleven kan beregne hvilken vej trafikken vil tage igennem netværket, baseret på output fra routertabeller i IPv4 og/eller IPv6.
 3. Eleven kan på baggrund af en subnet/wildcard maske beregne et IP-range.
@@ -12,3 +13,5 @@
 12. Eleven kan konfigurere DHCP server på en router.
 13. Eleven kan konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.
 14. Eleven kan implementere NAT på en router.
+
+####
