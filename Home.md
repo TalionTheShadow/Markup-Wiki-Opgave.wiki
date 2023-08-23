@@ -16,7 +16,7 @@ _Database_
 _SQL_
 
 ## Objekt-orienteret programmering
-_Målpinde_
+_Målpinde_  
 _Metoder, class og constructor_
 
 ## Computerteknologi
