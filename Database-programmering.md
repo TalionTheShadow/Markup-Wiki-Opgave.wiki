@@ -1,6 +1,5 @@
 #### _Målpinde_
-                                                                                                                                                                                     
-  Målpinde for H1:                                                                                                                                                                                                                                                 
+                                                                                                                                                                                                                                                                                                                                                                                                     
 1. Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner.    
 2.  Eleven kan anvende INSERT, UPDATE, DELETE til at foretage manipulationer af en tabel.                                                                                                        
  3. Eleven kan oprette, redigere og slette tabeller samt dokumentere vha. E/R-diagram.                                                                                                          
