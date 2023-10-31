@@ -1,27 +1,17 @@
 #### Målpinde 
 Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.
 
-Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.
-
-Eleven kan definere og designe egne klasser.
-
-Eleven kan erklære og instantiere objekter.
-
-Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
-
-Eleven kan anvende en given kodestandard for det pågældende sprog.
-
-Eleven kan håndtere "exception handling".
-
-Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.
-
-Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
-
-Eleven kan implementere abstrakte klasser og metoder.
-
-Eleven kan skelne mellem override og overload af metoder.
-
-Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
+1. Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.  
+2. Eleven kan definere og designe egne klasser.  
+3. Eleven kan erklære og instantiere objekter.  
+4. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.  
+5. Eleven kan anvende en given kodestandard for det pågældende sprog.
+6. Eleven kan håndtere "exception handling".  
+7. Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.  
+8. Eleven kan udarbejde en applikation som gør brug af OOP konceptet.  
+9. Eleven kan implementere abstrakte klasser og metoder.  
+10. Eleven kan skelne mellem override og overload af metoder.  
+11. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.  
  
 
 #### Hvad er objektorienteret programmering?
