@@ -1,9 +1,28 @@
 #### Målpinde 
-1. At kunne arbejde med objektorienteret programmering (OOP) i C# herunder klasser og metoder, analysere og oversætte virkelighed (OOA), samt benytte de datastrukturer som er relevante for løsning af opgaven.     
-2. At opnå et bredt kendskab til C#   
-3. Udvide kendskabet til og bruge database normalisering, SQL, relationer, tabeller etc.  
-4. at kunne lave færdig statisk klasse med databasekommunikation der kan bruges på de følgende moduler.   
-5. At kunne arbejde med integration mellem database SQL og C#  
+Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.
+
+Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.
+
+Eleven kan definere og designe egne klasser.
+
+Eleven kan erklære og instantiere objekter.
+
+Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
+
+Eleven kan anvende en given kodestandard for det pågældende sprog.
+
+Eleven kan håndtere "exception handling".
+
+Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.
+
+Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+
+Eleven kan implementere abstrakte klasser og metoder.
+
+Eleven kan skelne mellem override og overload af metoder.
+
+Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
+ 
 
 #### Hvad er objektorienteret programmering?
 
@@ -20,3 +39,5 @@ Hvis vi for eksempel har en bil, så er selve bilen en class, mens at fx Dodge C
 
 #### Hvad er en class? 
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/8e3c281c-bb0a-43b6-ad9c-2c4dacac4988)
+
+
