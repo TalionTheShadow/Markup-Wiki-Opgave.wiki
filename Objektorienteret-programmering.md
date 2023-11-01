@@ -26,8 +26,12 @@ Hvis vi for eksempel har en bil, så er selve bilen en class, mens at fx Dodge C
 #### Hvad er en metode?
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/79a74293-b101-4e64-ad2a-b9ce07b8d0ce)
 
+En metode er en blok kode som kun kører når den bliver kaldt på. Grunden til man bruger denne slags kode er netop fordi at den tillader at du kan genbruge koden.
 
 #### Hvad er en class? 
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/8e3c281c-bb0a-43b6-ad9c-2c4dacac4988)
+
+En class er i princippet et template til objekter, hvilket vil sige at, ligesom der står højere oppe i wikiet, ville et eksempel på det være at sige
+Class kunne være "Fruit" og så ville et objekt, som er en instans af en class, kunne være "Strawberry" eller "Apple"
 
 
