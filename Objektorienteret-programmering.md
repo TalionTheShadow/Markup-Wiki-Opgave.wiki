@@ -2,10 +2,11 @@
 Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.
 
 1. Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.  
-![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/aacd6842-ba99-403e-8101-fa6e58bb368c)
-
 2. Eleven kan definere og designe egne klasser.  
+![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/8a2b12c4-0f62-4c6c-be8a-faa1730398d2)
 3. Eleven kan erklære og instantiere objekter.  
+![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/e1f3c064-ff14-4df6-9cf6-bbee50c9cde2)
+
 4. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.  
 5. Eleven kan anvende en given kodestandard for det pågældende sprog.
 6. Eleven kan håndtere "exception handling".  
