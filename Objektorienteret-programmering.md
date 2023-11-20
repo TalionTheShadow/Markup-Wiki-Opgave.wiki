@@ -26,7 +26,7 @@ Hvis vi for eksempel har en bil, så er selve bilen en class, mens at fx Dodge C
 #### Hvad er en constructor?
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/2b1dccb0-7aa5-46f3-9fef-f1f96362c4ee)
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/8b568422-fdc7-4dca-b078-2f1793dfefb8)  
-En constructor er en special metode som er lavet til at initialisere objekter, når et objekt af en klasse er lavet, bliver constructor kaldt.
+En constructor er en special metode som er lavet til at initialisere objekter, når et objekt af en klasse er lavet, bliver constructor kaldt automatisk sådan so koden virker. Hvis du ikke selv skriver din constructor, bliver det kaldt for en 'default constructor' men du kan selv skrive din egen som billedet viser.
 
 #### Hvad er en metode?
 ![image](https://github.com/TalionTheShadow/Markup-Wiki-Opgave/assets/113335240/79a74293-b101-4e64-ad2a-b9ce07b8d0ce)
